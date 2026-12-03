@@ -13,6 +13,8 @@
 
 </div>
 
+> 🔗 **Sister repo:** the voice-enabled Streamlit app that serves this model lives in [generative-ai-chatbot](https://github.com/oxayavongsa/generative-ai-chatbot). This repo is the training and evaluation work.
+
 ## Overview
 Rule-based chatbots break as soon as a conversation leaves the script. This project builds a **generative** dialogue model instead. It fine-tunes **T5-small** as a text-to-text model (`dialogue: <input>` → `<response>`) on movie conversations, and the inference function `generate_response()` takes a conversation-history list, so earlier turns can be fed back in as context. The pipeline covers corpus parsing, NLP preprocessing, EDA, PyTorch training, evaluation, and an interactive chat loop.
 
