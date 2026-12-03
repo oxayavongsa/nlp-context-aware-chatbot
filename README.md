@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repo has moved.** It now lives in [generative-ai-chatbot/training](https://github.com/oxayavongsa/generative-ai-chatbot/tree/main/training), with its full commit history. This copy is archived (read-only).
+
 <div align="center">
 
 # 🎬 Context-Aware Movie Chatbot
